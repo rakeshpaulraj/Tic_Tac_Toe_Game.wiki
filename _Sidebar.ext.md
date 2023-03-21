@@ -1,3 +1,3 @@
 1. [[Home]]
-1.  [[Technical documentation]]
-1.  [[Standards]]
+1. [[Technical documentation]]
+1. [[Standards]]
